@@ -23,23 +23,21 @@ def check_water(water_level: int) -> None:
         raise WaterError("Not enough water in the tank!")
 
 
-def test_plant_error() -> None:
+def test_all_errors() -> None:
+    print("=== Custom Garden Errors Demo ===")
+
     print("Testing PlantError...")
     try:
         check_plant(True)
     except PlantError as e:
         print(f"Caught PlantError: {e}")
 
-
-def test_water_error() -> None:
     print("Testing WaterError...")
     try:
         check_water(4)
     except WaterError as e:
         print(f"Caught WaterError: {e}")
 
-
-def test_all_garden_errors() -> None:
     print("Testing catching all garden errors...")
     try:
         check_plant(True)
@@ -50,14 +48,8 @@ def test_all_garden_errors() -> None:
     except GardenError as e:
         print(f"Caught GardenError: {e}")
 
-
-def main() -> None:
-    print("=== Custom Garden Errors Demo ===")
-    test_plant_error()
-    test_water_error()
-    test_all_garden_errors()
     print("All custom error types work correctly!")
 
 
 if __name__ == "__main__":
-    main()
+    test_all_errors()

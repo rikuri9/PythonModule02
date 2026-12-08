@@ -15,8 +15,10 @@ def water_plant(plant_name: str) -> None:
 
 
 def test_watering_system() -> None:
+    print("=== Garden Watering System ===")
     print("Testing valid plants...")
     print("Opening watering system")
+
     try:
         water_plant("Tomato")
         water_plant("Lettuce")
@@ -39,12 +41,8 @@ def test_watering_system() -> None:
     finally:
         print("Closing watering system")
 
-
-def main() -> None:
-    print("=== Garden Watering System ===")
-    test_watering_system()
     print("Cleanup alway happens, even with errors!")
 
 
 if __name__ == "__main__":
-    main()
+    test_watering_system()
