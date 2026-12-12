@@ -12,11 +12,10 @@ def garden_operations(operation_number: int) -> None:
 
 def test_error_types() -> None:
     print("=== Garden Error Types Demo ===")
-    operation_numbers = [0, 1, 2, 3, 4]
-    for operation_number in operation_numbers:
-        print(f"Testing operation {operation_number}...")
+    for number in [0, 1, 2, 3, 4]:
+        print(f"Testing operation {number}...")
         try:
-            garden_operations(operation_number)
+            garden_operations(number)
             print("Operation completed successfully")
         except ValueError as e:
             print(f"Caught ValueError: {e}")
